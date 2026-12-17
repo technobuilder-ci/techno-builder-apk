@@ -1,0 +1,24 @@
+name: mtjr_tknw_altjryby
+description: "متجر تكنو التجريبي - تطبيق متجر مبني بـ Flutter"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.10.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/config.json
+    - assets/logo.png
+    - assets/products/

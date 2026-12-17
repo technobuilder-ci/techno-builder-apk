@@ -1,0 +1,45 @@
+{
+  "appName": "متجر تكنو التجريبي",
+  "tagline": "نسخة تجريبية من تكنو بيلدر",
+  "packageId": "com.technodeveloper.mtjr_tknw_altjryby",
+  "primaryColor": "#0F766E",
+  "secondaryColor": "#F59E0B",
+  "currency": "ج.م",
+  "contactEmail": "tikno.pi.pi@gmail.com",
+  "developer": "Techno Developer",
+  "version": "1.0.0",
+  "products": [
+    {
+      "id": "p1",
+      "name": "زيت زيتون ١ لتر",
+      "price": 180,
+      "desc": "",
+      "color": "#0F766E",
+      "image": ""
+    },
+    {
+      "id": "p2",
+      "name": "عسل نحل طبيعي",
+      "price": 95.5,
+      "desc": "",
+      "color": "#F59E0B",
+      "image": ""
+    },
+    {
+      "id": "p3",
+      "name": "جبنة رومي",
+      "price": 220,
+      "desc": "",
+      "color": "#0EA5E9",
+      "image": ""
+    },
+    {
+      "id": "p4",
+      "name": "تمر سكري ١ كجم",
+      "price": 140,
+      "desc": "",
+      "color": "#8B5CF6",
+      "image": ""
+    }
+  ]
+}
